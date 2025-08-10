@@ -1,0 +1,58 @@
+---
+import { Image } from "astro:assets";
+import Gtlogo02 from '../assets/images/gt-logo_02.png';
+import Gtlogo03 from '../assets/images/gt-logo_03.png';
+import Subtitle from '../assets/images/sub-title.png';
+import Soundon from '../assets/images/sound-on.png';
+import Soundoff from '../assets/images/sound-off.png';
+---
+
+<head>
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/destyle.css@1.0.15/destyle.css"
+  />
+</head>
+<div class="gt-logo-wrapper">
+  <div class="gt-logo-container">
+    <h1 class="gt-logo">
+      <svg class="gt-logo__svg" xmlns="http://www.w3.org/2000/svg" width="95.51300048828125" height="101.8550033569336" viewBox="0 0 95.513 101.855">
+        <defs>
+          <style>
+            .cls-1 {
+              fill: none;
+              stroke: #262121;
+              stroke-miterlimit: 10;
+              stroke-width: 10.7px;
+            }
+          </style>
+        </defs>
+        <g transform="translate(-798.001 -343.002)">
+        <path class="cls-1 svg-elem-1" d="M39.419,53.212v.531l-.061,2.194a15.932,15.932,0,0,1-15.94,14.609H21.255A17.19,17.19,0,0,1,15.081,69.4a15,15,0,0,1-8.586-8.59,17.176,17.176,0,0,1-1.144-6.27V21.35a16.049,16.049,0,0,1,16-16h2.075A16.046,16.046,0,0,1,39.419,21.357V53.245L39.4,80.132a18.369,18.369,0,0,1-1.23,6.8c-1.47,3.8-5.157,9.073-15.235,9.57H22.4" transform="translate(798 343)"></path>
+          <path class="cls-1 svg-elem-2" d="M95.514,38.592H55.359A15.932,15.932,0,0,0,39.419,53.2v.044" transform="translate(798 343)"></path>
+          <path class="cls-1 svg-elem-3" d="M77.412,13.012l0,46.563c.011,7.551,6.825,15.768,16.821,16.159h.869" transform="translate(798 343)"></path>
+        </g>
+      </svg>
+      <Image src={Gtlogo02} width={180} height={200} quality={7} alt="" class="gt-logo__img gt-logo__img01"/>
+      <Image src={Gtlogo03} width={180} height={200} quality={7} alt="" class="gt-logo__img gt-logo__img02"/>
+    </h1>
+    <div class="loading-bottom">
+        <h2 class="gt-logo-subtitle blink-text">
+          <Image src={Subtitle} width={559} height={36} quality={10} alt="" class="gt-logo-subtitle__img"/>
+        </h2>
+        <div class="sound-select">
+          <div class="sound-select__on se-yes hov-pointer" id="loading-y">
+            <Image src={Soundon} width={472} height={120} quality={10} alt="" class="sound-select__on-img"/>
+          </div>
+          <div class="sound-select__off">
+            <Image src={Soundoff} width={110} height={25} quality={10} alt="" class="sound-select__off-img" id="loading-n" />
+          </div>
+        </div>
+    </div>
+    <div class="progress-container">
+      <div class="progress-bar" id="myBar"></div>
+    </div>
+  </div>
+</div>
+
+

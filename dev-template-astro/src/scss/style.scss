@@ -1,0 +1,17 @@
+@use 'common';
+@use 'color';
+@use 'mixin';
+@use 'animation';
+@use 'title';
+@use 'section1';
+@use 'section2';
+@use 'section3';
+@use 'section4';
+@use 'section5';
+@use 'section6';
+@use 'section7';
+@use 'errorscreen';
+
+@use "./cursor/cursor.scss";
+@use "./loading/loading.scss";
+@use './sound-toggle/sound-toggle';

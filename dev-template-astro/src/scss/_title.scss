@@ -1,0 +1,30 @@
+@use 'mixin';
+
+.title{
+    position: absolute;
+    left: 64px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 99;
+
+    .pc{
+        @include mixin.sp{
+            display: none;
+        }
+    }
+
+    .sp{
+        display: none;
+
+        @include mixin.sp{
+            display: block;
+        }
+    }
+
+
+    @include mixin.sp{
+        left: 50%;
+        top: 20px;
+        transform: translateX(-50%);
+    }
+}

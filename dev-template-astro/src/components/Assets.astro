@@ -1,0 +1,20 @@
+---
+import { Image } from 'astro:assets';
+import camera from '../images/camera-581126_1920.jpg';
+---
+
+<h1>画像</h1>
+<div class="camera">
+    <Image src={camera} alt="a camera" quality={10}/>
+</div>
+<div class="camera">
+    <img src="/public/assets/camera-581126_1920.jpg" alt="">
+</div>
+
+<style>
+    .camera img{
+        width: 300px;
+        height: 250px;
+        object-fit: cover;
+    }
+</style>

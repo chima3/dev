@@ -1,0 +1,120 @@
+@use 'color';
+@use 'mixin';
+
+.section3{
+        width: 200px;
+        height: 134px;
+        position: absolute;
+        right: 50px;
+        transform: translate(0,-50%);
+        top: 50%;
+        z-index: 5;
+
+    .window{
+        width: 172px;
+        height: 114px;
+        border: 10px solid #000;
+        right: 6px;
+        transform: translateY(-50%);
+        top: 50%;
+        background-color: color.$body-color;
+        box-sizing: initial !important;
+
+        &__list{
+            padding: 0 30px 0 46px;
+            margin: 0;
+            transform: translateY(-50%);
+            top: 50%;
+
+            &--options{
+                position: relative;
+                padding: 10px 0;
+
+                span{
+                    left: -22px;
+                    top: 8px;
+                    pointer-events: none;
+                }
+
+                img{
+                    pointer-events: none;
+                }
+            }
+
+        }
+    }
+
+    .strategywindow{
+        border: 10px solid #000;
+        right: 188px;
+        top: 40px;
+        width: 276px;
+        height: 200px;
+        background-color: color.$body-color;
+        transition: all 0.2s linear;
+
+
+        &__list{
+            padding: 0px 32px 0px 44px;
+            margin: 0;
+            transform: translateY(-50%);
+            top: 50%;
+
+            &--options{
+                list-style: none;
+                position: relative;
+
+                span{
+                    left: -22px;
+                    top: -2px;
+                }
+            }
+
+            .options2{
+                margin-top: 15px;
+            }
+
+        }
+    }
+
+
+    .memberwindow{
+        border: 10px solid #000;
+        right: 188px;
+        top: calc(50% - 134px);
+        width: 220px;
+        height: 458px;
+        background-color: color.$body-color;
+        transition: all 0.2s linear;
+
+        &__list{
+            padding: 0px 32px 0px 44px;
+            margin: 0;
+            transform: translateY(-50%);
+            top: 50%;
+
+            &--options{
+                list-style: none;
+                position: relative;
+
+                span{
+                    left: -22px;
+                    top: -2px;
+                }
+
+                img{
+                    pointer-events: none;
+                }
+            }
+
+            .options2{
+                margin-top: 15px;
+            }
+
+        }
+    }
+
+    @include mixin.sp{
+        display: none;
+    }
+}

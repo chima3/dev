@@ -1,0 +1,50 @@
+@use 'color';
+
+.section4{
+        position: absolute;
+        bottom: 42px;
+        left: 50%;
+        z-index: 100;
+        transform: translateX(-50%);
+
+    .message1,.message2,.message3,.message4,.message5,.message6,.message7,.message8,.message9,.message10{
+        transition: all 0.2s linear;
+        position: absolute;
+        left: 0;
+        bottom: 0;
+    }
+
+    .swiper{
+        width: 674px;
+    }
+    .swiper-wrapper {
+    /* wrapperのサイズを調整 */
+    }
+
+   .swiper-slide {
+     /* スライドのサイズを調整、中身のテキスト配置調整、背景色 */
+     background-color: color.$body-color;
+     border: 10px solid #000;
+     width: 654px !important;
+     padding: 45px 64px;
+     box-sizing: border-box;
+   }
+   
+   
+   .window5__inner{
+       width: 506px;
+       height: 112px;
+       overflow-y: scroll;
+   }
+   .window5__inner::-webkit-scrollbar{
+           display: none;
+       }
+   .typewriter{
+       white-space: break-spaces;
+       color: #000;
+       font-family: 'misakiFont',sans-serif;
+       font-size: 24px;
+       letter-spacing: 1px;
+       line-height: 40px;
+   }
+}

@@ -1,0 +1,35 @@
+---
+import { Image } from 'astro:assets';
+import obj1 from '../assets/images/b-obj1.svg';
+import obj2 from '../assets/images/b-obj2.svg';
+import obj3 from '../assets/images/b-obj3.svg';
+import obj4 from '../assets/images/b-obj4.svg';
+import obj5 from '../assets/images/b-obj5.svg';
+import obj6 from '../assets/images/b-obj6.svg';
+---
+
+
+<div class="swiper-container slider2">
+  <div class="swiper-wrapper" id="swiper-wrapper2">
+    <div class="swiper-slide">
+      <Image src={obj6} width={630} height={350} alt="a" quality={10}/>
+    </div>
+    <div class="swiper-slide">
+      <Image src={obj5} width={630} height={350} alt="a" quality={10}/>
+    </div>
+    <div class="swiper-slide">
+      <Image src={obj4} width={630} height={350} alt="a" quality={10}/>
+    </div>
+    <div class="swiper-slide">
+      <Image src={obj3} width={630} height={350} alt="a" quality={10}/>
+    </div>
+    <div class="swiper-slide">
+      <Image src={obj2} width={630} height={350} alt="a" quality={10}/>
+    </div>
+    <div class="swiper-slide">
+      <Image src={obj1} width={630} height={350} alt="a" quality={10}/>
+    </div>
+  </div>
+</div>
+
+

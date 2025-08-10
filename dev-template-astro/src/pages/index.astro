@@ -1,0 +1,70 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Title from '@components/title.astro';
+import Section1 from '../components/section1.astro';
+import Section2 from '../components/randomSlider.astro';
+import Section3 from '../components/window.astro';
+import Section4 from '../components/messagewindow.astro';
+import Section5 from '@components/section5.astro';
+import Section6 from './slidewindow.astro';
+import Section7 from '@components/windowsp.astro';
+import Errorscreen from '@components/errorscreen.astro';
+import Loading from "@components/loading.astro";
+import Sound from "@components/sound-toggle.astro";
+import '../scss/style.scss';
+---
+
+<Layout title="Welcome to Astro!">
+	<div id="cursor" class="cursor">
+		<img class="cursor__img" src="/images/cursor.svg" alt="">
+	</div>
+	<main id="main">
+		<Loading />
+		<div class="wrapper">
+		<section class="title">
+			<Title />
+		</section>
+		<section class="section1">
+			<Section1 />
+		</section>
+		<section class="section2">
+			<Section2 />
+		</section>
+		<section class="section3">
+			<Section3 />
+		</section>
+		<Errorscreen />
+		<section class="section4">
+			<Section4 />
+		</section>
+		<section class="section5">
+			<Section5 />
+		</section>
+		<section class="section6">
+			<Section6 />
+		</section>
+		<section class="section7">
+			<Section7 />
+		</section>
+		<Sound />
+	    </div>
+	  </main>
+
+	  <!-------------- Swiper CSS ------------------------------------------------------------->
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
+      <!-------------- Swiper JS -------------------------------------------------------------->
+      <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+	  <script type="module" src="/js/jquery-3.6.0.min.js" defer></script>
+	  <script type="module" src="/js/myswiper.js"></script>
+	  <script type="module" src="/js/myswiper2.js"></script>
+	  <script type="module" src="/js/window.js"></script>
+	  <script type="module" src="/js/errorscreen.js"></script>
+	  <script type="module" src="/js/slidewindow.js" defer></script>
+	  <script type="module" src="/js/message.js"></script>
+	  <script type="module" src="/js/messagesp.js"></script>
+	  <script type="module" src="/js/slidewindowsp.js"></script>
+	  <script type="module" src="/js/cursor.js"></script>
+	  <script type="module" src="/js/loading.js"></script>
+	  <script type="module" src="/js/sound-toggle.js" defer></script>
+
+</Layout>

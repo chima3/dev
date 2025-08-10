@@ -1,0 +1,27 @@
+---
+import { Image } from 'astro:assets';
+import Error from '../assets/images/errortext.svg';
+import Okbutton from '../assets/images/okbutton.svg';
+---
+
+<div class="errorscreen d-none ani-error" id="errorscreen1">
+  <div class="errorscreen__text">
+    <img src="/assets/errortext1.svg" alt="グレイビートレインはどんなしごともそっせんしてかんがえやりきるしゅうだんなのでせんたくできません">
+      <Image class="errorscreen__text--ok" src={Okbutton} width={285} height={75} alt='OK' quality={10} />
+  </div>
+</div>
+
+
+  <div class="errorscreen d-none ani-error" id="errorscreen2">
+    <div class="errorscreen__text">
+        <Image src={Error} width={404} height={371} alt="グレイビートレインはどんなしごともチームでたのしむのでせんたくできません" quality={10}/>
+        <Image class="errorscreen__text--ok" src={Okbutton} width={285} height={75} alt='OK' quality={10} />
+    </div>
+  </div>
+
+  <div class="errorscreen d-none ani-error" id="errorscreen3">
+    <div class="errorscreen__text">
+        <img src="/assets/errortext3.svg" alt="グレイビートレインはじょうしきをこえたアイデアをうみだすのでせんたくできません">
+        <Image class="errorscreen__text--ok" src={Okbutton} width={285} height={75} alt='OK' quality={10} />
+    </div>
+  </div>

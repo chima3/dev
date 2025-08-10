@@ -1,0 +1,65 @@
+@use 'mixin';
+@use 'color';
+
+.section7{
+    display: none;
+    bottom: 24px;
+    left: 16px;
+
+    .windowsp{
+        &__top,&__bottom{
+            width: 298px;
+            border: 10px solid #000;
+            box-sizing: border-box;
+            padding: 11px 0;
+            text-align: center;
+            background-color: color.$body-color;
+
+        }
+
+        &__top{
+            border-bottom:none !important;
+        }
+    }
+
+
+    .strategywindow{
+        border: 10px solid #000;
+        right: 0;
+        bottom: 0;
+        width: 298px;
+        height: 242px;
+        background-color: color.$body-color;
+        transition: all 0.2s linear;
+        box-sizing: border-box;
+
+
+        &__list{
+            padding: 0px 32px 0px 44px;
+            margin: 0;
+            transform: translateY(-50%);
+            top: 50%;
+
+            &--options{
+                list-style: none;
+                position: relative;
+
+                span{
+                    left: -22px;
+                    top: -2px;
+                }
+            }
+
+            .options2{
+                margin-top: 15px;
+            }
+
+        }
+    }
+
+
+    @include mixin.sp{
+        display: block;
+        position: absolute;
+    }
+}

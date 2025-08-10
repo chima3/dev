@@ -1,0 +1,65 @@
+@use 'mixin';
+@use 'color';
+
+.section6{
+    display: none;
+    height: 100svh;
+    background-color: rgba(235, 216, 77, 0.95);
+    width: 100%;
+    transition: all 0.3s linear;
+
+    #closebtn{
+        position: absolute;
+        right: 16px;
+        top: 24px;
+    }
+
+    .swipersp{
+        padding: 0 40px !important;
+        top: 50%;
+        transform: translate(0,-50%) scale(0);
+        transition: all 0.2s linear;
+    }
+    .swiper-wrapper {
+    /* wrapperのサイズを調整 */
+    }
+    
+    .swiper-slide {
+    /* スライドのサイズを調整、中身のテキスト配置調整、背景色 */
+    border: 10px solid #000;
+    box-sizing: border-box;
+    padding: 40px 30px;
+    background-color: color.$body-color;
+    }
+    
+    
+    .windowsp__inner{
+    height: 333px;
+    overflow-y: scroll;
+    }
+    .windowsp__inner::-webkit-scrollbar{
+        display: none;
+    }
+    .typewriter{
+    white-space: break-spaces;
+    color: #000;
+    font-size: 18px;
+    letter-spacing: 1px;
+    font-family: 'misakiFont',sans-serif;
+    line-height: 30px;
+    }
+
+    @include mixin.sp{
+        position: fixed;
+        top: 0;
+        z-index: 999;
+
+        &.open{
+            display: block;
+    
+            .open2{
+                transform:  translate(0,-50%) scale(1);
+            }
+        }
+    }
+}

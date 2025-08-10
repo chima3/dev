@@ -1,0 +1,30 @@
+<div class="window5">
+    <div class="window5__inner"  id="window-inner">
+        <div id="typewriter5"></div>
+    </div>
+</div>
+
+<style>
+    .window5{
+        top: 50%;
+        left: 50%;
+        background-color: #000;
+        z-index: 999;
+        color: #fff;
+        width: 300px;
+        height: 80px;
+        padding: 5px;
+    }
+    .window5__inner{
+        border: 3px solid #fff;
+        height: calc(100% - 6px);
+        overflow-y: auto;
+    }
+    .window5__inner::-webkit-scrollbar{
+        display: none;
+    }
+    #typewriter5{
+        padding: 10px;
+        text-align: justify;
+    }
+</style>

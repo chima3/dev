@@ -1,0 +1,11 @@
+---
+interface Props {
+	page_name: string;
+}
+
+const { page_name } = Astro.props;
+---
+
+<footer>
+    footer要素<br>このページは{page_name}です。
+</footer>

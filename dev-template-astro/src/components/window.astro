@@ -1,0 +1,100 @@
+---
+import { Image } from 'astro:assets';
+import Windowtext1 from '../assets/images/windowtext-strategy-.svg';
+import Windowtext2 from '../assets/images/windowtext-talk-.svg';
+import Strategy1 from '../assets/images/strategy1.svg';
+import Strategy2 from '../assets/images/strategy2.svg';
+import Strategy3 from '../assets/images/strategy3.svg';
+import Strategy4 from '../assets/images/strategy4.svg';
+import Member1 from '../assets/images/member1.svg';
+import Member2 from '../assets/images/member2.svg';
+import Member3 from '../assets/images/member3.svg';
+import Member4 from '../assets/images/member4.svg';
+import Member5 from '../assets/images/member5.svg';
+import Member6 from '../assets/images/member6.svg';
+import Member7 from '../assets/images/member7.svg';
+import Member8 from '../assets/images/member8.svg';
+import Member9 from '../assets/images/member9.svg';
+import Member10 from '../assets/images/member10.svg';
+import Triangle from '../assets/images/options-triangle.svg';
+---
+
+  <div class="window poab" id="test">
+      <div class="window__list poab">
+          <div class="window__list--options hov-pointer se-select" id="windowtext1">
+              <span class="poab triangle1"><Image src={Triangle} width={15} height={27} alt="" quality={10}/></span>
+              <Image src={Windowtext1} width={96} height={22} alt="さくせん" quality={10}/>
+          </div>
+          <div class="window__list--options hov-pointer se-select" id="talk">
+              <span class="opa0 poab triangle2"><Image src={Triangle} width={15} height={27} alt="" quality={10}/></span>
+              <Image src={Windowtext2} width={76} height={22} alt="はなす" quality={10}/>
+          </div>
+      </div>
+  </div>
+
+  <div id="strategy" class="strategywindow poab" style="transform:scale(0);">
+    <ul class="strategywindow__list poab">
+        <li class="strategywindow__list--options hov-pointer se-yes">
+            <span class="poab"><Image src={Triangle} width={15} height={27} alt="" quality={10}/></span>
+            <Image src={Strategy1} width={194} height={22} alt="ワクワクしようぜ" quality={10}/>
+        </li>
+        <li class="strategywindow__list--options options2 hov-pointer se-error">
+            <span class="opa0 poab"><Image src={Triangle} width={15} height={27} alt="" quality={10}/></span>
+            <Image class='strategy1' src={Strategy2} width={200} height={22} alt="ようすをうかがう" quality={10}/>
+        </li>
+        <li class="strategywindow__list--options options2 hov-pointer se-error">
+            <span class="opa0 poab"><Image src={Triangle} width={15} height={27} alt="" quality={10}/></span>
+            <Image class='strategy2' src={Strategy3} width={200} height={22} alt="ひとりでがんばる" quality={10}/>
+        </li>
+        <li class="strategywindow__list--options options2 hov-pointer se-error">
+            <span class="opa0 poab"><Image src={Triangle} width={15} height={27} alt="" quality={10}/></span>
+            <Image class='strategy3' src={Strategy4} width={172} height={22} alt="AIにまかせる" quality={10}/>
+        </li>
+    </ul>
+  </div>
+
+
+  <div id="member" class="memberwindow poab" style="transform:scale(0);">
+    <ul class="memberwindow__list poab">
+        <li id="member1" class="memberwindow__list--options hov-pointer se-select se-talk">
+            <span class="poab"><Image src={Triangle} width={15} height={27} alt="" quality={10}/></span>
+            <Image src={Member1} width={91} height={22} alt="よこやま" quality={10}/>
+        </li>
+        <li id="member2" class="memberwindow__list--options options2 hov-pointer se-select se-talk">
+            <span class="opa0 poab"><Image src={Triangle} width={15} height={27} alt="" quality={10}/></span>
+            <Image src={Member2} width={69} height={22} alt="なんり" quality={10}/>
+        </li>
+        <li id="member3" class="memberwindow__list--options options2 hov-pointer se-select se-talk">
+            <span class="opa0 poab"><Image src={Triangle} width={15} height={27} alt="" quality={10}/></span>
+            <Image src={Member3} width={139} height={22} alt="やまもと（さ）" quality={10}/>
+        </li>
+        <li id="member4" class="memberwindow__list--options options2 hov-pointer se-select se-talk">
+            <span class="opa0 poab"><Image src={Triangle} width={15} height={27} alt="" quality={10}/></span>
+            <Image src={Member4} width={67} height={22} alt="しばた" quality={10}/>
+        </li>
+        <li id="member5" class="memberwindow__list--options options2 hov-pointer se-select se-talk">
+            <span class="opa0 poab"><Image src={Triangle} width={15} height={27} alt="" quality={10}/></span>
+            <Image src={Member5} width={45} height={22} alt="ざま" quality={10}/>
+        </li>
+        <li id="member6" class="memberwindow__list--options options2 hov-pointer se-select se-talk">
+            <span class="opa0 poab"><Image src={Triangle} width={15} height={27} alt="" quality={10}/></span>
+            <Image src={Member6} width={138} height={22} alt="やまもと（き）" quality={10}/>
+        </li>
+        <li id="member7" class="memberwindow__list--options options2 hov-pointer se-select se-talk">
+            <span class="opa0 poab"><Image src={Triangle} width={15} height={27} alt="" quality={10}/></span>
+            <Image src={Member7} width={99} height={22} alt="わたなべ" quality={10}/>
+        </li>
+        <li id="member8" class="memberwindow__list--options options2 hov-pointer se-select se-talk">
+            <span class="opa0 poab"><Image src={Triangle} width={15} height={27} alt="" quality={10}/></span>
+            <Image src={Member8} width={96} height={22} alt="にわさき" quality={10}/>
+        </li>
+        <li id="member9" class="memberwindow__list--options options2 hov-pointer se-select se-talk">
+            <span class="opa0 poab"><Image src={Triangle} width={15} height={27} alt="" quality={10}/></span>
+            <Image src={Member9} width={90} height={22} alt="まつした" quality={10}/>
+        </li>
+        <li id="member10" class="memberwindow__list--options options2 hov-pointer se-select">
+            <span class="opa0 poab"><Image src={Triangle} width={15} height={27} alt="" quality={10}/></span>
+            <Image src={Member10} width={72} height={22} alt="かつま" quality={10}/>
+        </li>
+    </ul>
+  </div>

@@ -1,0 +1,45 @@
+@use 'color';
+@use 'mixin';
+
+@font-face {
+    font-family: 'misakiFont'; /* フォントの名前を指定 */
+    src: url('/assets/font/subset_misaki_gothic.woff') format('truetype'); /* フォントファイルのパスを指定 */
+    /* 他のフォントの設定（weightやstyleなど）も追加できます */
+}
+
+html{
+    background-color: color.$body-color;
+}
+
+main{
+    position: relative;
+    overflow-x: auto;
+    overflow-y: hidden;
+
+}
+
+body{
+    margin: 0;
+    // cursor: none;
+}
+
+.wrapper{
+    min-width: 1200px;
+    overflow: hidden;
+    position: relative;
+    min-height: 600px;
+
+    @include mixin.sp{
+        min-width: 100%;
+    }
+}
+
+.poab{
+    position: absolute;
+}
+.opa0{
+    opacity: 0;
+}
+.d-none{
+    display: none;
+}

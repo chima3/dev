@@ -1,0 +1,19 @@
+@use 'mixin';
+
+.section5{
+    position: absolute;
+    max-width: 100%;
+    bottom: -30%;
+    right: -15%;
+    transform: rotate(-18deg);
+
+    .swiper-container{
+        .swiper-wrapper{
+            transition-timing-function: linear !important;
+        }
+    }
+
+    @include mixin.sp{
+        bottom: -20%;
+    }
+}
